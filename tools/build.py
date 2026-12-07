@@ -301,6 +301,8 @@ def package(env: Env, hbapps: dict[str, Path]):
             shutil.rmtree(slot)
         (slot / "build").mkdir(parents=True)
         shutil.copyfile(NANO / folder / "Info.plist", slot / "Info.plist")
+        if (NANO / folder / "icon_art.png").exists():      # drawn on the glossy disc (tools/make_icon.py)
+            shutil.copyfile(NANO / folder / "icon_art.png", slot / "icon_art.png")
         shutil.copyfile(blob, slot / "build" / blob.name)
         try:
             zpath = Path(pa.package_app(name, dist / f"{name}.zip"))

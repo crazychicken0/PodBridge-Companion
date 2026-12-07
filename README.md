@@ -1,5 +1,7 @@
 # PodBridge Companion
 
+<img src="docs/icon.png" width="112" alt="PodBridge Companion icon">
+
 An app for the iPod nano 7th generation ([NanoApps](https://github.com/nfzerox/NanoApps), firmware 1.1.2). It lets you remove songs, edit their details (title, artist, album, album artist, genre, year, track) and rename or delete playlists, right on the iPod. The stock Music app can't do any of this. It shows up as **PodBridge** on the home screen.
 
 It works together with [PodBridge](https://github.com/crazychicken0/PodBridge) on your PC, and does nothing without it.
@@ -66,7 +68,8 @@ uv run --with ziglang python tools/check.py --nanonet <NanoNET> --link
 app/          the app: companion.c, Info.plist, Makefile
 common/       pbc_data (PodBridge's files), plus UI, file and helper code shared with NanoSpotify
 tests/        host test for pbc_data (built with zig)
-tools/        build.py, check.py, install.py
+tools/        build.py, check.py, install.py, make_icon.py (draws app/icon_art.png and the docs/ previews)
+docs/         icon previews, napps.store listing text
 ```
 
 The shared C code comes from [NanoSpotify](https://github.com/crazychicken0/NanoSpotify).

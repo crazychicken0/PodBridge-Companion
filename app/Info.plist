@@ -5,7 +5,7 @@
 	<key>CFBundleName</key>		<string>PodBridge</string>
 	<key>CFBundleExecutable</key>	<string>nsp_companion</string>
 	<key>HBAppKind</key>			<integer>1</integer>
-	<key>HBIconGlyph</key>		<string>list-check</string>
-	<key>HBIconColor</key>		<string>#7c3aed</string>
+	<key>HBIconGlyph</key>		<string>rotate</string>
+	<key>HBIconColor</key>		<string>#2563eb</string>
 </dict>
 </plist>
