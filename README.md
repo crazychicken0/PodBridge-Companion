@@ -4,7 +4,6 @@ An app for the iPod nano 7th generation ([NanoApps](https://github.com/nfzerox/N
 
 It works together with [PodBridge](https://github.com/crazychicken0/PodBridge) on your PC, and does nothing without it.
 
-> **Status: not yet run on an iPod.** The code that reads and writes PodBridge's files is tested on the PC, and the app compiles and links against the NanoApps SDK.
 
 ## How it works
 
