@@ -43,7 +43,7 @@ All are in `/Data/PodBridge` on the iPod: UTF-8, one record per line, tab-separa
 uv run --with pillow --with pyelftools python tools/build.py
 ```
 
-The script uses the Arm GNU Toolchain in `third_party/toolchain` (or `arm-none-eabi-gcc` on your PATH). On the first run it fetches [NanoNET](https://github.com/NGF-ME/NanoNET) (pinned; only its build rules and app-heap helper are used, not the network), LVGL and Font Awesome into `third_party/`. It also builds NanoApps' `silverutil` once with Rust (`third_party/rust`, or `cargo` on your PATH). To share an existing `third_party` folder (NanoSpotify's, say), set `PBC_THIRD_PARTY`.
+The script uses the Arm GNU Toolchain in `third_party/toolchain` (or `arm-none-eabi-gcc` on your PATH). On the first run it fetches [NanoNET](https://github.com/NGF-ME/NanoNET) (pinned; only its build rules and app-heap helper are used, not the network), LVGL and Font Awesome into `third_party/`. It also builds NanoApps' `silverutil` once with Rust (`third_party/rust`, or `cargo` on your PATH). To use a `third_party` folder somewhere else, set `PBC_THIRD_PARTY`.
 
 **Linux/macOS with make:** `make -C app` builds through NanoNET's makefiles (with NanoNET in `third_party/NanoNET`).
 
