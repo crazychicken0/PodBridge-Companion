@@ -1,0 +1,13 @@
+# Downloaded toolchains and dependencies (tools/build.py fetches them)
+third_party/
+
+# Build output
+build-obj/
+dist/
+app/build/
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc

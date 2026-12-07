@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>	<string>org.nanospotify.companion</string>
+	<key>CFBundleName</key>		<string>PodBridge</string>
+	<key>CFBundleExecutable</key>	<string>nsp_companion</string>
+	<key>HBAppKind</key>			<integer>1</integer>
+	<key>HBIconGlyph</key>		<string>list-check</string>
+	<key>HBIconColor</key>		<string>#7c3aed</string>
+</dict>
+</plist>
