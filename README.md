@@ -4,6 +4,9 @@ An app for the iPod nano 7th generation ([NanoApps](https://github.com/nfzerox/N
 
 It works together with [PodBridge](https://github.com/crazychicken0/PodBridge) on your PC, and does nothing without it.
 
+## Install
+
+Download `PodBridge-Companion.zip` from the [latest release](https://github.com/crazychicken0/PodBridge-Companion/releases/latest) and copy its `Apps/PodBridge.nanoapp` folder into `/Apps` on your iPod (NanoApps must already be on it). Then eject, open Settings and go Home (or restart the iPod) so the firmware finds the new app. [PodBridge](https://github.com/crazychicken0/PodBridge) on your PC does the rest.
 
 ## How it works
 
