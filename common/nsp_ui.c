@@ -100,10 +100,12 @@ lv_obj_t *ui_list_row(lv_obj_t *list, const char *l1, const char *l2, lv_event_c
         lv_obj_remove_flag(b, LV_OBJ_FLAG_CLICKABLE);
     }
     lv_obj_t *a = ui_label(b, &lv_font_montserrat_16, C_TEXT, l1);
-    lv_obj_set_width(a, LV_PCT(100));
+    /* LONG_DOT only truncates with "..." when the height is fixed; with an automatic height it wraps
+     * onto extra lines that spill out of the row. One line each, so a long title or album ends in "..." */
+    lv_obj_set_size(a, LV_PCT(100), lv_font_get_line_height(&lv_font_montserrat_16));
     lv_label_set_long_mode(a, LV_LABEL_LONG_DOT);
     lv_obj_t *c = ui_label(b, &lv_font_montserrat_14, C_DIM, l2);
-    lv_obj_set_width(c, LV_PCT(100));
+    lv_obj_set_size(c, LV_PCT(100), lv_font_get_line_height(&lv_font_montserrat_14));
     lv_label_set_long_mode(c, LV_LABEL_LONG_DOT);
     lv_obj_align(c, LV_ALIGN_BOTTOM_LEFT, 0, 0);
     return b;
